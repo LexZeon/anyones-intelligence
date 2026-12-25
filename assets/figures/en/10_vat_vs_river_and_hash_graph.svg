@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1090" viewBox="0 0 1200 1090">
+  <title>Recursive vat collapse vs. flowing river and meaning-hash loop</title>
+  <rect width="100%" height="100%" fill="#ffffff" />
+  <rect x="0" y="0" width="1200" height="1090" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1" />
+  <text x="56" y="28" font-family="DejaVu Sans" font-size="14" font-weight="bold" fill="#0072B2" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">FIGURE 10</text>
+  <text x="1144" y="28" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#5B6775" text-anchor="end" dominant-baseline="text-before-edge" xml:space="preserve">ANYONE'S INTELLIGENCE</text>
+  <text x="56" y="58" font-family="DejaVu Sans" font-size="27" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Recursive vat collapse vs. flowing river and meaning-hash loop</text>
+  <text x="56" y="102" font-family="DejaVu Sans" font-size="17" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Analogy &amp; architecture hypothesis | From static dense weights to a self-scouring meaning-hash graph.</text>
+  <polyline points="56,144 1144,144" fill="none" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="56" y="166" font-family="DejaVu Sans" font-size="20" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">A · Two metaphors for recursive self-improvement (RSI)</text>
+  <rect x="56" y="206" width="524" height="228" rx="8" fill="#FFF6F0" stroke="#CBD5E1" stroke-width="1.3" />
+  <rect x="56" y="218" width="4.5" height="204" rx="0" fill="#D55E00" stroke="none" stroke-width="1" />
+  <text x="78" y="222" font-family="DejaVu Sans" font-size="13" font-weight="bold" fill="#D55E00" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">PROBABILISTIC BOTTLENECK</text>
+  <text x="78" y="246" font-family="DejaVu Sans" font-size="20" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Static tensor vat: impurity concentration</text>
+  <text x="78" y="281" font-family="DejaVu Sans" font-size="16.5" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">• Words and meanings fuse in frozen dense weights</text>
+  <text x="78" y="303.275" font-family="DejaVu Sans" font-size="16.5" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">• Emits 1% self-consistent 'perfect minor errors'</text>
+  <text x="78" y="325.55" font-family="DejaVu Sans" font-size="16.5" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">• Repeated distillation concentrates errors to collapse</text>
+  <rect x="620" y="206" width="524" height="228" rx="8" fill="#F2F8FC" stroke="#CBD5E1" stroke-width="1.3" />
+  <rect x="620" y="218" width="4.5" height="204" rx="0" fill="#0072B2" stroke="none" stroke-width="1" />
+  <text x="642" y="222" font-family="DejaVu Sans" font-size="13" font-weight="bold" fill="#0072B2" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">PROPOSED FLOW PARADIGM</text>
+  <text x="642" y="246" font-family="DejaVu Sans" font-size="20" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Flowing river: scouring &amp; sediment</text>
+  <text x="642" y="281" font-family="DejaVu Sans" font-size="16.5" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">• Continuous I/O; design targets the flow law itself</text>
+  <text x="642" y="303.275" font-family="DejaVu Sans" font-size="16.5" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">• Prediction-feedback mismatch scours faulty edges</text>
+  <text x="642" y="325.55" font-family="DejaVu Sans" font-size="16.5" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">• Verified causal links settle; language grows on top</text>
+  <polyline points="56,464 1144,464" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="56" y="486" font-family="DejaVu Sans" font-size="20" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">B · U-shaped loop decoupling post-linguistic signals from pre-linguistic meaning hashes</text>
+  <rect x="240" y="534" width="720" height="206" rx="10" fill="#F2F8FC" stroke="#0072B2" stroke-width="1.8" />
+  <text x="266" y="552" font-family="DejaVu Sans" font-size="13.5" font-weight="bold" fill="#0072B2" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">PRE-LINGUISTIC CORE (NO DENSE WEIGHT MATRIX)</text>
+  <rect x="266" y="584" width="320" height="134" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+  <rect x="266" y="596" width="4.5" height="110" rx="0" fill="#0072B2" stroke="none" stroke-width="1" />
+  <text x="288" y="600" font-family="DejaVu Sans" font-size="17.5" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">1. Meaning-hash nodes</text>
+  <text x="288" y="631.625" font-family="DejaVu Sans" font-size="14.5" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Unique Hash ID per distinct sense</text>
+  <text x="288" y="651.2" font-family="DejaVu Sans" font-size="14.5" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Unbounded creation of new nodes</text>
+  <rect x="614" y="584" width="320" height="134" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+  <rect x="614" y="596" width="4.5" height="110" rx="0" fill="#0072B2" stroke="none" stroke-width="1" />
+  <text x="636" y="600" font-family="DejaVu Sans" font-size="17.5" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">2. Explicit relation edges</text>
+  <text x="636" y="631.625" font-family="DejaVu Sans" font-size="14.5" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Learning adds hormone-tagged edges</text>
+  <text x="636" y="651.2" font-family="DejaVu Sans" font-size="14.5" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Sparse activation avoids explosion</text>
+  <polyline points="586,651 606.5,651" fill="none" stroke="#0072B2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="614,651 604,655.2 604,646.8" fill="#0072B2" stroke="none" />
+  <rect x="56" y="808" width="460" height="172" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3" />
+  <rect x="56" y="820" width="4.5" height="148" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+  <text x="78" y="824" font-family="DejaVu Sans" font-size="18" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Post-linguistic input (physical signals)</text>
+  <text x="78" y="856.3" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Text, audio frequency bands, expressions, sensors</text>
+  <text x="78" y="876.55" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">(Candidate 0/1 dynamic pyramid unpacks upward)</text>
+  <rect x="684" y="808" width="460" height="172" rx="8" fill="#FFF6F0" stroke="#CBD5E1" stroke-width="1.3" />
+  <rect x="684" y="820" width="4.5" height="148" rx="0" fill="#D55E00" stroke="none" stroke-width="1" />
+  <text x="706" y="824" font-family="DejaVu Sans" font-size="18" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Post-linguistic output (words or action)</text>
+  <text x="706" y="856.3" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Winning chain descends into surface phrasing,</text>
+  <text x="706" y="876.55" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">or drives actions bound to meaning nodes</text>
+  <polyline points="160,808 160,637 232.5,637" fill="none" stroke="#0072B2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="240,637 230,641.2 230,632.8" fill="#0072B2" stroke="none" />
+  <text x="176" y="748" font-family="DejaVu Sans" font-size="14" font-weight="bold" fill="#0072B2" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">↑ Unpack upward: hashes &amp; hormones</text>
+  <polyline points="960,637 1040,637 1040,800.5" fill="none" stroke="#D55E00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="1040,808 1035.8,798 1044.2,798" fill="#D55E00" stroke="none" />
+  <text x="1024" y="748" font-family="DejaVu Sans" font-size="14" font-weight="bold" fill="#D55E00" text-anchor="end" dominant-baseline="text-before-edge" xml:space="preserve">Descend to words / motion ↓</text>
+  <polyline points="684,894 523.5,894" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" />
+  <polygon points="516,894 526,889.8 526,898.2" fill="#334155" stroke="none" />
+  <text x="600" y="852" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="text-before-edge" xml:space="preserve">World feedback</text>
+  <text x="600" y="870.9" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="text-before-edge" xml:space="preserve">(active scouring)</text>
+  <polyline points="56,1020 1144,1020" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="56" y="1038" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Conceptual architecture · Extends Sections 5.6–5.8 by decoupling surface words/tokens from explicit meaning-hash nodes.</text>
+</svg>

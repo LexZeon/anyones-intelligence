@@ -1,8 +1,8 @@
 # Editable research figures / 可编辑研究图
 
-These nine diagrams organize the author's account of Anyone's Intelligence. They are conceptual diagrams, not experimental results or computed simulations.
+These twelve diagrams organize the author's account of Anyone's Intelligence. They are conceptual diagrams, not experimental results or computed simulations.
 
-九张图均由文字、节点、连线、分层区域等矢量图元构成，不使用生成式图片。图中的坐标、曲线与线宽是排版及概念表达，不是测量数据。页面使用深色主题；插图保留适合阅读与导出的浅色画布。
+十二张图均由文字、节点、连线、分层区域等矢量图元构成，不使用生成式图片。图中的坐标、曲线与线宽是排版及概念表达，不是测量数据。页面使用深色主题；插图保留适合阅读与导出的浅色画布。
 
 ## Files / 文件
 
@@ -25,6 +25,9 @@ Chinese exports are in `../`; English exports are in `../en/`.
 | 07 | `07_foundation_and_history` | 先天基础与经历后的状态 / Foundation and history |
 | 08 | `08_transformer_analogy` | 两个 Transformer 类比角度 / Two angles of analogy |
 | 09 | `03_state_dependent_participation` | 多条联系共同参与 / State-dependent joint contribution |
+| 10 | `10_vat_vs_river_and_hash_graph` | 概率水缸浓缩坍缩 vs 活水河流与意思哈希环 / Vat collapse vs. river and meaning-hash loop |
+| 11 | `11_fission_pyramid_and_hardware_tiers` | 意思节点动态裂变阶梯与三级硬件同构 / Dynamic meaning fission and three-tier hardware |
+| 12 | `12_hormone_pathfinding_and_subtraction` | 内化传感器激素寻路与“在人之上做减法” / Hormone pathfinding and subtraction to task AI |
 
 The three original filename stems remain stable; figure numbers follow reading order.
 
@@ -52,4 +55,4 @@ python assets/figures/source/render_figures.py --dependency-path PATH_TO_EXISTIN
 
 On Windows the renderer uses Microsoft YaHei for Chinese. `DIAGRAM_CJK_FONT` and `DIAGRAM_CJK_BOLD_FONT` can specify alternative local font files.
 
-The layout scripts are `render_figures.py`, `render_supporting_overview.py`, and `render_supporting_mechanisms.py`. `diagram_scene.py` exports their shared diagram elements to all three formats. Editing a `.drawio` file changes that copy; export it in the editor to update its SVG/PNG. Running the scripts again rebuilds the diagrams from the Python layouts.
+The layout scripts are `render_figures.py`, `render_supporting_overview.py`, `render_supporting_mechanisms.py`, and `render_chapter6_architecture.py`. `diagram_scene.py` exports their shared diagram elements to all three formats. Editing a `.drawio` file changes that copy; export it in the editor to update its SVG/PNG. Running the scripts again rebuilds the diagrams from the Python layouts.
