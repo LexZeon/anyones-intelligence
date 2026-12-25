@@ -3,6 +3,26 @@
   "timezone": "America/Los_Angeles",
   "entries": [
     {
+      "id": "2026-12-24-weightless-meaning-graph-v110",
+      "date": "2026-12-24",
+      "type": "page",
+      "title": "发布第六章：非权重意思哈希图谱、动态裂变阶梯与多维激素寻路假说 v1.1.0",
+      "summary": "在保留前五章认知链原文的基础上新增中英文第六章（6.1–6.7）及第 10–12 号可编辑矢量图：系统阐述外挂管家反思、递归浓缩“水杯杂质坍缩”与活水思维河流、词（后语言）与意思（先语言）解耦哈希图谱、由混沌整块到元逻辑的四级动态裂变阶梯与上下文记忆切片（GPU/VRAM × CPU/RAM × Disk 三级硬件同构）、内化传感器多维激素并发寻路、衔接具身动作与 0/1 动态金字塔的 U 型升降环，以及“零意思婴儿冷启动”与“先模拟完整激素的人、再做减法删减为任务型 AI”的路线，并附六组相关前沿研究对照。",
+      "title_en": "Chapter 6: Weightless Meaning-Hash Graph, Dynamic Chunk Fission & Multi-Hormone Pathfinding v1.1.0",
+      "summary_en": "Extends the bilingual study with Chapter 6 (6.1–6.7) and editable Figures 10–12 while preserving Chapters 1–5: details the critique of external agent crutches, recursive 'water-cup impurity concentration' vs. a self-scouring cognitive river, decoupling surface signals from meaning-hash nodes and explicit hormone-scored edges, the four-level holophrase-fission ladder backed by birth-context memory slices across GPU/VRAM, CPU/RAM, and Disk, live multi-hormone state determinism, the U-shaped embodied/0-1 pyramid loop, zero-meaning infant cold start, affective subtraction into task-oriented AI, and six scholarly comparison notes.",
+      "files": [
+        { "path": "docs/research/zh-CN.md", "change": "modified" },
+        { "path": "docs/research/en.md", "change": "modified" },
+        { "path": "site/research/zh.html", "change": "modified" },
+        { "path": "site/research/index.html", "change": "modified" },
+        { "path": "docs/RESEARCH_PLAN.md", "change": "modified" },
+        { "path": "CHANGELOG.md", "change": "modified" },
+        { "path": "assets/figures/10_vat_vs_river_and_hash_graph.svg", "change": "added" },
+        { "path": "assets/figures/11_fission_pyramid_and_hardware_tiers.svg", "change": "added" },
+        { "path": "assets/figures/12_hormone_pathfinding_and_subtraction.svg", "change": "added" }
+      ]
+    },
+    {
       "id": "2026-11-07-wording-v101",
       "date": "2026-11-07",
       "type": "page",

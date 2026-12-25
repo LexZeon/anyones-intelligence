@@ -63,6 +63,27 @@
     "elements": 51
   },
   {
+    "language": "zh",
+    "name": "10_vat_vs_river_and_hash_graph",
+    "width": 1200.0,
+    "height": 1090.0,
+    "elements": 46
+  },
+  {
+    "language": "zh",
+    "name": "11_fission_pyramid_and_hardware_tiers",
+    "width": 1200.0,
+    "height": 1080.0,
+    "elements": 48
+  },
+  {
+    "language": "zh",
+    "name": "12_hormone_pathfinding_and_subtraction",
+    "width": 1200.0,
+    "height": 1090.0,
+    "elements": 48
+  },
+  {
     "language": "en",
     "name": "01_single_chain",
     "width": 1200.0,
@@ -124,5 +145,26 @@
     "width": 1200.0,
     "height": 1110.0,
     "elements": 51
+  },
+  {
+    "language": "en",
+    "name": "10_vat_vs_river_and_hash_graph",
+    "width": 1200.0,
+    "height": 1090.0,
+    "elements": 46
+  },
+  {
+    "language": "en",
+    "name": "11_fission_pyramid_and_hardware_tiers",
+    "width": 1200.0,
+    "height": 1080.0,
+    "elements": 48
+  },
+  {
+    "language": "en",
+    "name": "12_hormone_pathfinding_and_subtraction",
+    "width": 1200.0,
+    "height": 1090.0,
+    "elements": 48
   }
 ]

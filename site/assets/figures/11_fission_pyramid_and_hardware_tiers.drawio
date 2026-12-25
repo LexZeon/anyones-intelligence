@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" type="device" compressed="false">
+  <diagram id="scene" name="意思节点的动态裂变阶梯与三级硬件认知同构">
+    <mxGraphModel dx="1200" dy="1080" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1080" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="item-0" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;html=0;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="item-1-line-0" value="FIGURE 11" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=DejaVu Sans;fontSize=14;fontStyle=1;fontColor=#0072B2;" vertex="1" parent="1">
+          <mxGeometry x="56" y="28" width="86.330938" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="item-2-line-0" value="ANYONE'S INTELLIGENCE" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=right;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="964.11625" y="28" width="179.88375" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="item-3-line-0" value="意思节点的动态裂变阶梯与三级硬件认知同构" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Heiti TC;fontSize=27;fontStyle=1;fontColor=#17212B;" vertex="1" parent="1">
+          <mxGeometry x="56" y="58" width="544" height="36.45" as="geometry" />
+        </mxCell>
+        <mxCell id="item-4-line-0" value="本文假说｜破除人工预设绝对原子义原；以上下文记忆切片支撑节点拆合，并映射至异构硬件。" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=17;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="56" y="102" width="718" height="22.95" as="geometry" />
+        </mxCell>
+        <mxCell id="item-5" value="" style="edgeStyle=none;noEdgeStyle=1;orthogonalLoop=0;rounded=0;curved=0;html=0;startArrow=none;endArrow=none;strokeColor=#CBD5E1;strokeWidth=1.2;dashed=0;fixDash=1;dashPattern=8 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="56" y="144" as="sourcePoint" />
+            <mxPoint x="1144" y="144" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="item-6-line-0" value="左：由混沌整块到元逻辑的四级裂变／重组" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Heiti TC;fontSize=20;fontStyle=1;fontColor=#0072B2;" vertex="1" parent="1">
+          <mxGeometry x="56" y="166" width="384" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="item-7-line-0" value="右：硬件 × 认知三级分工（零显存负担破黑箱）" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Heiti TC;fontSize=20;fontStyle=1;fontColor=#D55E00;" vertex="1" parent="1">
+          <mxGeometry x="620" y="166" width="428.58125" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="item-8" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#FFF6F0;strokeColor=#CBD5E1;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="56" y="210" width="524" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="item-9" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;html=0;fillColor=#D55E00;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="56" y="222" width="4.5" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="item-10-line-0" value="P1 · 混沌整块层（只知痛爽，不知主次）" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Heiti TC;fontSize=18.5;fontStyle=1;fontColor=#17212B;" vertex="1" parent="1">
+          <mxGeometry x="78" y="226" width="348.952734" height="24.975" as="geometry" />
+        </mxCell>
+        <mxCell id="item-11-line-0" value="例：婴儿挨打并听见“你不能这么做”，整团信号" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="78" y="258.975" width="345" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-11-line-1" value="打包为单个粗哈希节点，直接绑定高痛觉分保命" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="78" y="279.9" width="329.5" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-12" value="" style="edgeStyle=none;noEdgeStyle=1;orthogonalLoop=0;rounded=0;curved=0;html=0;startArrow=none;endArrow=none;strokeColor=#0072B2;strokeWidth=2.6;dashed=0;fixDash=1;dashPattern=8 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="318" y="362" as="sourcePoint" />
+            <mxPoint x="318" y="400.5" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="item-12-arrow" value="" style="shape=triangle;direction=east;rotation=90;html=0;fillColor=#0072B2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="313" y="398.8" width="10" height="8.4" as="geometry" />
+        </mxCell>
+        <mxCell id="item-13" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="56" y="408" width="524" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="item-14" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;html=0;fillColor=#0072B2;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="56" y="420" width="4.5" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="item-15-line-0" value="P2 · 对比拆解层（反差碰撞，裂变零件）" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Heiti TC;fontSize=18.5;fontStyle=1;fontColor=#17212B;" vertex="1" parent="1">
+          <mxGeometry x="78" y="424" width="348.952734" height="24.975" as="geometry" />
+        </mxCell>
+        <mxCell id="item-16-line-0" value="与新经历（如被抱并听见“你真乖”→多巴胺）对比，" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="78" y="456.975" width="376" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-16-line-1" value="向下切分剥离出「#你」与「#不能这么做」独立节点" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="78" y="477.9" width="365.367969" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-17" value="" style="edgeStyle=none;noEdgeStyle=1;orthogonalLoop=0;rounded=0;curved=0;html=0;startArrow=none;endArrow=none;strokeColor=#0072B2;strokeWidth=2.6;dashed=0;fixDash=1;dashPattern=8 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="318" y="560" as="sourcePoint" />
+            <mxPoint x="318" y="598.5" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="item-17-arrow" value="" style="shape=triangle;direction=east;rotation=90;html=0;fillColor=#0072B2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="313" y="596.8" width="10" height="8.4" as="geometry" />
+        </mxCell>
+        <mxCell id="item-18" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="56" y="606" width="524" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="item-19" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;html=0;fillColor=#0072B2;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="56" y="618" width="4.5" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="item-20-line-0" value="P3 · 主次结构层（理清槽位，跨场景重组）" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Heiti TC;fontSize=18.5;fontStyle=1;fontColor=#17212B;" vertex="1" parent="1">
+          <mxGeometry x="78" y="622" width="367.452734" height="24.975" as="geometry" />
+        </mxCell>
+        <mxCell id="item-21-line-0" value="区分施动者、动作与否定关系，支持自由聚变拼装" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="78" y="654.975" width="345" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-21-line-1" value="未见过的新复合意思，无需人工预设固定原子表" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="78" y="675.9" width="329.5" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-22" value="" style="edgeStyle=none;noEdgeStyle=1;orthogonalLoop=0;rounded=0;curved=0;html=0;startArrow=none;endArrow=none;strokeColor=#0072B2;strokeWidth=2.6;dashed=0;fixDash=1;dashPattern=8 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="318" y="758" as="sourcePoint" />
+            <mxPoint x="318" y="796.5" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="item-22-arrow" value="" style="shape=triangle;direction=east;rotation=90;html=0;fillColor=#0072B2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="313" y="794.8" width="10" height="8.4" as="geometry" />
+        </mxCell>
+        <mxCell id="item-23" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#F2F8FC;strokeColor=#CBD5E1;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="56" y="804" width="524" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="item-24" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;html=0;fillColor=#334155;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="56" y="816" width="4.5" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="item-25-line-0" value="P4 · 底层元逻辑层（河底沉淀，可逆切分）" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Heiti TC;fontSize=18.5;fontStyle=1;fontColor=#17212B;" vertex="1" parent="1">
+          <mxGeometry x="78" y="820" width="367.452734" height="24.975" as="geometry" />
+        </mxCell>
+        <mxCell id="item-26-line-0" value="剥离具体场景沉淀通用因果律；遇新反例仍可继续" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="78" y="852.975" width="345" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-26-line-1" value="向下切分，高频熟路则可向上封装为宏节点提速" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="78" y="873.9" width="329.5" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-27" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#FFF6F0;strokeColor=#CBD5E1;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="620" y="210" width="524" height="212" as="geometry" />
+        </mxCell>
+        <mxCell id="item-28" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;html=0;fillColor=#D55E00;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="222" width="4.5" height="188" as="geometry" />
+        </mxCell>
+        <mxCell id="item-29-line-0" value="热区 1 · GPU + 显存 VRAM" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Heiti TC;fontSize=19;fontStyle=1;fontColor=#17212B;" vertex="1" parent="1">
+          <mxGeometry x="642" y="226" width="246.196562" height="25.65" as="geometry" />
+        </mxCell>
+        <mxCell id="item-30-line-0" value="先语言快直觉并发寻路：" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="642" y="259.65" width="174.5" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-30-line-1" value="• 仅驻留几字节纯数字 Hash ID 与激素边短向量" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="642" y="280.575" width="342.612031" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-30-line-2" value="• 绝不塞入文字释义，0 额外显存开销极速并行算分" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="642" y="301.5" width="365.506016" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-31" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#F2F8FC;strokeColor=#CBD5E1;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="620" y="476" width="524" height="238" as="geometry" />
+        </mxCell>
+        <mxCell id="item-32" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;html=0;fillColor=#0072B2;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="488" width="4.5" height="214" as="geometry" />
+        </mxCell>
+        <mxCell id="item-33-line-0" value="热区 2 · CPU + 系统内存 RAM" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Heiti TC;fontSize=19;fontStyle=1;fontColor=#17212B;" vertex="1" parent="1">
+          <mxGeometry x="642" y="492" width="269.735781" height="25.65" as="geometry" />
+        </mxCell>
+        <mxCell id="item-34-line-0" value="后语言慢逻辑归因与节点手术工坊：" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="642" y="525.65" width="252" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-34-line-1" value="• 热缓存近期活跃哈希的「当时理解上下文记忆切片」" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="642" y="546.575" width="381.161016" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-34-line-2" value="• 执行因果归因，对比切片拆解粗哈希或重组新节点" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="642" y="567.5" width="365.661016" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-34-line-3" value="• 手术完成后将更新后的纯哈希拓扑同步回 VRAM" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="642" y="588.425" width="357.460547" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-35" value="" style="shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;html=0;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="620" y="768" width="524" height="218" as="geometry" />
+        </mxCell>
+        <mxCell id="item-36" value="" style="shape=rectangle;rounded=0;absoluteArcSize=1;arcSize=0;html=0;fillColor=#334155;strokeColor=none;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="780" width="4.5" height="194" as="geometry" />
+        </mxCell>
+        <mxCell id="item-37-line-0" value="冷区 3 · 硬盘 Disk（思维的 .dSYM 符号表）" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Heiti TC;fontSize=19;fontStyle=1;fontColor=#17212B;" vertex="1" parent="1">
+          <mxGeometry x="642" y="784" width="381.325156" height="25.65" as="geometry" />
+        </mxCell>
+        <mxCell id="item-38-line-0" value="终身绝对记忆冷库与离线破黑箱审计：" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="642" y="817.65" width="267.5" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-38-line-1" value="• 新建哈希时强制归档原始情境切片与父节点来源" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="642" y="838.575" width="350.161016" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-38-line-2" value="• 平时 0 内存占用；需复盘时调入 RAM，或供人类离线" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="642" y="859.5" width="397.852578" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-38-line-3" value="  按寻路哈希序列一键反查为白话思考轨迹" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=15.5;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="642" y="880.425" width="293.322031" height="20.925" as="geometry" />
+        </mxCell>
+        <mxCell id="item-39" value="" style="edgeStyle=none;noEdgeStyle=1;orthogonalLoop=0;rounded=0;curved=0;html=0;startArrow=none;endArrow=none;strokeColor=#0072B2;strokeWidth=2.6;dashed=0;fixDash=1;dashPattern=8 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="805" y="422" as="sourcePoint" />
+            <mxPoint x="805" y="468.5" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="item-39-arrow" value="" style="shape=triangle;direction=east;rotation=90;html=0;fillColor=#0072B2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="800" y="466.8" width="10" height="8.4" as="geometry" />
+        </mxCell>
+        <mxCell id="item-40" value="" style="edgeStyle=none;noEdgeStyle=1;orthogonalLoop=0;rounded=0;curved=0;html=0;startArrow=none;endArrow=none;strokeColor=#D55E00;strokeWidth=2.6;dashed=0;fixDash=1;dashPattern=8 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="955" y="476" as="sourcePoint" />
+            <mxPoint x="955" y="429.5" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="item-40-arrow" value="" style="shape=triangle;direction=east;rotation=-90;html=0;fillColor=#D55E00;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="950" y="422.8" width="10" height="8.4" as="geometry" />
+        </mxCell>
+        <mxCell id="item-41-line-0" value="拓扑同步" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=center;fontFamily=Hiragino Sans GB;fontSize=14;fontStyle=0;fontColor=#17212B;" vertex="1" parent="1">
+          <mxGeometry x="850" y="439" width="60" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="item-42" value="" style="edgeStyle=none;noEdgeStyle=1;orthogonalLoop=0;rounded=0;curved=0;html=0;startArrow=none;endArrow=none;strokeColor=#334155;strokeWidth=2.4;dashed=0;fixDash=1;dashPattern=8 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="805" y="714" as="sourcePoint" />
+            <mxPoint x="805" y="760.5" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="item-42-arrow" value="" style="shape=triangle;direction=east;rotation=90;html=0;fillColor=#334155;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="800" y="758.8" width="10" height="8.4" as="geometry" />
+        </mxCell>
+        <mxCell id="item-43" value="" style="edgeStyle=none;noEdgeStyle=1;orthogonalLoop=0;rounded=0;curved=0;html=0;startArrow=none;endArrow=none;strokeColor=#0072B2;strokeWidth=2.4;dashed=1;fixDash=1;dashPattern=8 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="955" y="768" as="sourcePoint" />
+            <mxPoint x="955" y="721.5" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="item-43-arrow" value="" style="shape=triangle;direction=east;rotation=-90;html=0;fillColor=#0072B2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="950" y="714.8" width="10" height="8.4" as="geometry" />
+        </mxCell>
+        <mxCell id="item-44-line-0" value="归档／调取切片" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=center;fontFamily=Hiragino Sans GB;fontSize=14;fontStyle=0;fontColor=#17212B;" vertex="1" parent="1">
+          <mxGeometry x="829" y="731" width="102" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="item-45" value="" style="edgeStyle=none;noEdgeStyle=1;orthogonalLoop=0;rounded=0;curved=0;html=0;startArrow=none;endArrow=none;strokeColor=#0072B2;strokeWidth=2.6;dashed=1;fixDash=1;dashPattern=8 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="620" y="595" as="sourcePoint" />
+            <mxPoint x="587.5" y="595" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="item-45-arrow" value="" style="shape=triangle;direction=east;rotation=180;html=0;fillColor=#0072B2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="580" y="590.8" width="10" height="8.4" as="geometry" />
+        </mxCell>
+        <mxCell id="item-46" value="" style="edgeStyle=none;noEdgeStyle=1;orthogonalLoop=0;rounded=0;curved=0;html=0;startArrow=none;endArrow=none;strokeColor=#CBD5E1;strokeWidth=1;dashed=0;fixDash=1;dashPattern=8 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="56" y="1010" as="sourcePoint" />
+            <mxPoint x="1144" y="1010" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="item-47-line-0" value="概念示意 · 右侧硬件分工与第二章“理性的虚拟机（CPU 归因拆合）运行在感性的系统（GPU 激素快寻路）上”形成工程呼应。" style="text;html=0;whiteSpace=nowrap;overflow=visible;verticalAlign=top;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;fillColor=none;strokeColor=none;align=left;fontFamily=Hiragino Sans GB;fontSize=14;fontStyle=0;fontColor=#5B6775;" vertex="1" parent="1">
+          <mxGeometry x="56" y="1028" width="811.96625" height="18.9" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

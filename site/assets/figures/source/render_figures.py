@@ -201,13 +201,14 @@ def main():
     import json
     from render_supporting_overview import build as overview
     from render_supporting_mechanisms import build as mechanisms
+    from render_chapter6_architecture import build as chapter6
     out=Path(__file__).resolve().parent.parent
     manifest=[]
     for lang in ('zh','en'):
         folder=out if lang=='zh' else out/'en'
         folder.mkdir(parents=True,exist_ok=True)
-        scenes=[single_chain(lang),intersecting(lang),state_dependent(lang)]+overview(lang)+mechanisms(lang)
-        assert len(scenes)==9
+        scenes=[single_chain(lang),intersecting(lang),state_dependent(lang)]+overview(lang)+mechanisms(lang)+chapter6(lang)
+        assert len(scenes)==12
         for name,scene in scenes:
             scene.save(folder/name)
             manifest.append({'language':lang,'name':name,'width':scene.width,'height':scene.height,'elements':len(scene.items)})

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1090" viewBox="0 0 1200 1090">
+  <title>Hormone-modulated pathfinding and subtraction from human to AI</title>
+  <rect width="100%" height="100%" fill="#ffffff" />
+  <rect x="0" y="0" width="1200" height="1090" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1" />
+  <text x="56" y="28" font-family="DejaVu Sans" font-size="14" font-weight="bold" fill="#0072B2" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">FIGURE 12</text>
+  <text x="1144" y="28" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#5B6775" text-anchor="end" dominant-baseline="text-before-edge" xml:space="preserve">ANYONE'S INTELLIGENCE</text>
+  <text x="56" y="58" font-family="DejaVu Sans" font-size="27" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Hormone-modulated pathfinding and subtraction from human to AI</text>
+  <text x="56" y="102" font-family="DejaVu Sans" font-size="17" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Author's hypothesis | State-driven hormone scoring over temperature sampling; infant start and affective subtraction.</text>
+  <polyline points="56,144 1144,144" fill="none" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="56" y="166" font-family="DejaVu Sans" font-size="20" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">A · Internalized sensor-butler &amp; concurrent path scoring ('glowing red iron' illustration)</text>
+  <rect x="56" y="208" width="320" height="234" rx="8" fill="#FFF6F0" stroke="#CBD5E1" stroke-width="1.3" />
+  <rect x="56" y="220" width="4.5" height="210" rx="0" fill="#D55E00" stroke="none" stroke-width="1" />
+  <text x="78" y="224" font-family="DejaVu Sans" font-size="19" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Internalized sensor-butler</text>
+  <text x="78" y="257.65" font-family="DejaVu Sans" font-size="15.5" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Not an external hardcoded script,</text>
+  <text x="78" y="278.575" font-family="DejaVu Sans" font-size="15.5" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">but an intrinsic bodily sensor:</text>
+  <text x="78" y="299.5" font-family="DejaVu Sans" font-size="15.5" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">• Pain/alert → norepinephrine</text>
+  <text x="78" y="320.425" font-family="DejaVu Sans" font-size="15.5" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">• Reward/liking → dopamine</text>
+  <text x="78" y="341.35" font-family="DejaVu Sans" font-size="15.5" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">• Social tone → calm/hurt/anger</text>
+  <text x="78" y="362.275" font-family="DejaVu Sans" font-size="15.5" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Updates live multi-hormone table</text>
+  <rect x="416" y="208" width="728" height="234" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3" />
+  <text x="440" y="224" font-family="DejaVu Sans" font-size="14" font-weight="bold" fill="#334155" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Concurrent paths from '#glowing-iron' (illustrative scores, not empirical constants)</text>
+  <rect x="440" y="260" width="680" height="74" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+  <rect x="440" y="272" width="4.5" height="50" rx="0" fill="#0072B2" stroke="none" stroke-width="1" />
+  <text x="462" y="276" font-family="DejaVu Sans" font-size="16.5" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Path 1: #red-glow → #cute-liking → #reach-and-touch</text>
+  <text x="462" y="306.275" font-family="DejaVu Sans" font-size="14.5" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Initial curiosity link (illustrative dopamine edge +2)</text>
+  <rect x="440" y="350" width="680" height="76" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+  <rect x="440" y="362" width="4.5" height="52" rx="0" fill="#D55E00" stroke="none" stroke-width="1" />
+  <text x="462" y="366" font-family="DejaVu Sans" font-size="16.5" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Path 2: #glowing-iron → #severe-burn → #withdraw [Selected]</text>
+  <text x="462" y="396.275" font-family="DejaVu Sans" font-size="14.5" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Sensor-written burn edge (+90 pain alert &gt;&gt; +2; deterministic state-driven choice)</text>
+  <polyline points="376,325 408.5,325" fill="none" stroke="#D55E00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="416,325 406,329.2 406,320.8" fill="#D55E00" stroke="none" />
+  <rect x="56" y="458" width="1088" height="72" rx="8" fill="#FFFFFF" stroke="#0072B2" stroke-width="1.3" />
+  <text x="600" y="471" font-family="DejaVu Sans" font-size="14.5" font-weight="normal" fill="#17212B" text-anchor="middle" dominant-baseline="text-before-edge" xml:space="preserve">State determinism: replaces single-parameter Temperature sampling; given the live hormone table,</text>
+  <text x="600" y="490.575" font-family="DejaVu Sans" font-size="14.5" font-weight="normal" fill="#17212B" text-anchor="middle" dominant-baseline="text-before-edge" xml:space="preserve">path selection is functional, while the hormone state itself flows continuously with interaction.</text>
+  <polyline points="56,554 1144,554" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="56" y="576" font-family="DejaVu Sans" font-size="19" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">B · From 'zero-meaning infant start' to 'simulate human first, then subtract into task AI'</text>
+  <rect x="56" y="620" width="320" height="290" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+  <rect x="56" y="632" width="4.5" height="266" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+  <text x="78" y="636" font-family="DejaVu Sans" font-size="13" font-weight="bold" fill="#334155" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">STAGE 1 · COLD START</text>
+  <text x="78" y="660" font-family="DejaVu Sans" font-size="18" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Zero-meaning infant</text>
+  <text x="78" y="684.3" font-family="DejaVu Sans" font-size="18" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">(no mass pretraining)</text>
+  <text x="78" y="716.6" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Starts with 0 meaning nodes;</text>
+  <text x="78" y="736.85" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">only innate foundation hormone</text>
+  <text x="78" y="757.1" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">sensors, growing nodes &amp; edges</text>
+  <text x="78" y="777.35" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">bottom-up from feedback.</text>
+  <rect x="440" y="620" width="320" height="290" rx="8" fill="#F2F8FC" stroke="#CBD5E1" stroke-width="1.3" />
+  <rect x="440" y="632" width="4.5" height="266" rx="0" fill="#0072B2" stroke="none" stroke-width="1" />
+  <text x="462" y="636" font-family="DejaVu Sans" font-size="13" font-weight="bold" fill="#0072B2" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">STAGE 2 · FULL AFFECT RANGE</text>
+  <text x="462" y="660" font-family="DejaVu Sans" font-size="18" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Human-like cognition</text>
+  <text x="462" y="684.3" font-family="DejaVu Sans" font-size="18" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">(with affective bias)</text>
+  <text x="462" y="716.6" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Hormone baselines shape traits;</text>
+  <text x="462" y="736.85" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">mood shifts active interpretation</text>
+  <text x="462" y="757.1" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">paths. First text MVP targets</text>
+  <text x="462" y="777.35" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">empathic companion dialogue.</text>
+  <rect x="824" y="620" width="320" height="290" rx="8" fill="#FFF6F0" stroke="#CBD5E1" stroke-width="1.3" />
+  <rect x="824" y="632" width="4.5" height="266" rx="0" fill="#D55E00" stroke="none" stroke-width="1" />
+  <text x="846" y="636" font-family="DejaVu Sans" font-size="13" font-weight="bold" fill="#D55E00" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">STAGE 3 · SUBTRACTION</text>
+  <text x="846" y="660" font-family="DejaVu Sans" font-size="18" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Subtract affective weights</text>
+  <text x="846" y="684.3" font-family="DejaVu Sans" font-size="18" font-weight="bold" fill="#17212B" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">into calm task-oriented AI</text>
+  <text x="846" y="716.6" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">AI subtracts from human cognition</text>
+  <text x="846" y="736.85" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">rather than piling black boxes:</text>
+  <text x="846" y="757.1" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">zeroing 'anger/tilt' weights turns</text>
+  <text x="846" y="777.35" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">the same graph into a calm Agent.</text>
+  <polyline points="376,765 432.5,765" fill="none" stroke="#0072B2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="440,765 430,769.2 430,760.8" fill="#0072B2" stroke="none" />
+  <polyline points="760,765 816.5,765" fill="none" stroke="#D55E00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="824,765 814,769.2 814,760.8" fill="#D55E00" stroke="none" />
+  <text x="800" y="725" font-family="DejaVu Sans" font-size="14" font-weight="bold" fill="#D55E00" text-anchor="end" dominant-baseline="text-before-edge" xml:space="preserve">Subtract</text>
+  <rect x="56" y="928" width="1088" height="72" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <text x="80" y="941" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Open engineering challenge: reliably unpacking post-linguistic natural language into pre-linguistic</text>
+  <text x="80" y="959.9" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">meaning hashes and hormone scores without falling back on black-box pretraining.</text>
+  <polyline points="56,1020 1144,1020" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="56" y="1038" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#5B6775" text-anchor="start" dominant-baseline="text-before-edge" xml:space="preserve">Conceptual diagram · Addresses Sections 5.9 and 5.12 on infant origins, state modulation, and interpretive bias; no empirical results yet.</text>
+</svg>

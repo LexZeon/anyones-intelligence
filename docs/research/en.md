@@ -2,7 +2,7 @@
 
 **English** | [简体中文](zh-CN.md)
 
-**Version 1.0.1** · Recorded: **2026-11-07 03:03:42 PST (UTC−08:00)**
+**Version 1.1.0** · Recorded: **2026-12-24 19:20:00 PST (UTC−08:00)**
 
 Documentation version · America/Los_Angeles · [Version history](../../CHANGELOG.md)
 
@@ -472,3 +472,226 @@ Other connections continue to contribute. If the person is very hungry, the driv
 This account has connected innate mechanisms, experience, memory, language, imagination, and bodily responses. Further explanation needs to clarify how different weights and physiological states relate, and how the axes represent abstraction and successive rounds of experience. The items listed here have not been fully developed on this page; that does not establish whether I have already formed ideas about them.
 
 Discussion has also raised questions about initial memories, whether imagination feeds back into encoding, and the distinction between understanding and misunderstanding. These remain questions awaiting my response, not premises I have necessarily accepted. No clearly established self-contradiction has emerged in the discussion so far, but the consistency of the whole hypothesis and its empirical basis still need to be investigated separately.
+
+## 6 From the cognitive chain to a weightless graph architecture (December 2026 update)
+
+**【Research update / Author's hypothesis】**
+
+### Key points
+
+- **Why this chapter builds on Chapters 1–5 without overwriting them**
+  - Chapters 1–5 record my November 2026 starting point: innate `foundation`, physiological states shaping base weight and affective base color during encoding, shared connecting nodes and relation multipliers, and intersecting curves across levels of abstraction.
+  - At that stage, Sections 5.4 and 5.10 tentatively used shared surface words / tokens as connecting points and compared the network to a Transformer, while Section 5.12 left open how initial experiences enter a blank starting point, how states and weights specifically compute outcomes, and how understanding relates to interpretive bias.
+- **Core advances in December 2026**
+  - After dissecting modern attention mechanisms, `KV Cache`, and external memory scaffolding in practice, I pushed the framework past “resembling existing probabilistic LLMs” toward an explicit graph hypothesis aimed at eliminating dense black-box weight matrices and single-parameter `Temperature` dice-rolling.
+  - This update connects pre-linguistic meaning-hash nodes, post-linguistic physical signals, an internalized sensor-butler maintaining a live multi-hormone table, a four-level dynamic chunk-fission ladder (`P1–P4`), and a three-tier hardware division (`GPU/VRAM × CPU/RAM × Disk`).
+- **Epistemic and stage boundaries**
+  - Everything in this chapter represents architectural hypotheses, conceptual analogies, and scholarly coordinates for comparison; no prototype implementation or empirical validation is claimed yet.
+
+### Narrative
+
+Chapters 1–5 preserve how my questions first took shape in November 2026 out of philosophy of language, linguistics, and Lacanian inspiration. As I subsequently studied the internal mechanics of attention, `KV Cache`, and contemporary agent memory or verifier wrappers, I saw much more sharply why today's probabilistic foundation models fall short of genuine thinking—and realized that two directions I had originally conceived separately, a low-level physiological “butler” and an associative cognitive network, could merge into a single architecture.
+
+Rather than rewriting the earlier chapters and erasing how the theory evolved, Chapter 6 records the December 2026 architectural hypotheses in sequence: why static probabilistic distillation collapses under recursive self-improvement, how surface words decouple from explicit meaning-hash nodes, how coarse infant impressions split into structured logic across `GPU`, `CPU`, and `Disk`, and why we can start from a zero-meaning infant state to simulate full human-like affective cognition first—and then obtain calm, task-oriented AI by *subtracting* specific hormone dimensions. Each section also pairs my intuitions with related research in cognitive science, linguistics, and machine learning so readers of this repository can situate these hypotheses within existing work.
+
+### 6.1 Rethinking high-dimensional weight matrices and external agent crutches
+
+**【Author's hypothesis / Problem diagnosis】**
+
+#### Key points
+
+- **Organic neural growth vs. rigid high-dimensional matrices**
+  - Functional specialization in biological brains resembles neurons growing toward patterns of blood supply and activity rather than uniformly pre-allocated, high-dimensional matrix layers.
+  - Contemporary LLMs spread representations across excessively high dimensions, spending vast compute on statistical fitting and surface disambiguation rather than genuine reasoning processes; lowering redundant dimensionality redirects limited compute toward thinking itself.
+- **Bare weights perform statistical word-stitching without intrinsic causal attribution**
+  - Forward passes through dense weight tensors fuse pre-linguistic impressions with post-linguistic surface tokens, excelling at statistical association (predicting high-probability token continuations) while lacking intrinsic attribution—hence bare models still fail simple character counts or repeat subtle email mistakes whenever statistical priors favor the wrong pattern.
+  - Standard supervised and reinforcement objectives grow weights *top-down* from human target answers rather than *bottom-up* from survival and experiential feedback.
+- **Rejecting external hardcoded crutches: internalizing memory and the butler**
+  - When current AI systems avoid repeating mistakes, they largely rely on external hardcoded “butler” scripts managing context, external hippocampus-like note databases recording penalty scores, or external tool branches—splitting learning completely apart from acting.
+  - For genuine cognition, both hippocampal memory and the state-regulating butler must belong to the brain's own intrinsic machinery rather than standing outside it as hardcoded crutches.
+
+#### Narrative
+
+When I compared my memory network to a Transformer in Section 5.10, I focused on weighted connections; examining bare weight tensors more closely made clear that rigid layer-by-layer matrix multiplication only succeeds at the surface. Biological brain regions are not pre-engineered dense matrices—they emerge as neurons grow along gradients of blood supply and activity. Modern language models spread dimensions far too wide, burning compute—especially painful under constrained hardware budgets—on high-dimensional statistical smoothing rather than decomposing how thought actually works.
+
+Strip away external scaffolding and a bare weight stack mostly performs intuitive statistical association—sliding down high-probability word sequences—without genuine causal attribution. Moreover, its representations grow downward from preset human answers. Today's agent engineering masks these limits by bolting an external hardcoded butler and an external memory database onto a frozen model, forcing learning and execution into two disconnected systems. In my view, an external Python script catching a model's hallucination does not mean the model thinks; both the butler and memory encoding must be internalized into the cognitive core itself.
+
+> **【Scholarly note | Cognitive scaffolding and parametric boundaries】External memory wrappers vs. intrinsic attribution**
+>
+> Contemporary LLM agents widely rely on external memory streams, reflection logs, and tool-use wrappers to compensate for frozen weights and brittle attribution (for example, Park et al.'s 2023 *Generative Agents* architecture retrieves scored textual memory records outside model parameters to guide behavior). While effective as systems engineering, state tracking and error correction reside in external orchestration code rather than intrinsic model dynamics—reinforcing the principle in `RESEARCH_PLAN.md` that engineering wrapper gains must be evaluated separately from internal cognitive mechanisms. [Park et al., 2023](https://arxiv.org/abs/2304.03442)
+
+### 6.2 Recursive concentration collapse and the flowing cognitive river
+
+**【Author's hypothesis / Imagination and analogy】**
+
+#### Key points
+
+- **Humans as natural recursive self-improvement (RSI) systems, and RSI as distillation**
+  - Humans add, revise, and prune connections daily, acting as lifelong recursive self-improvement systems.
+  - Mathematically, an AI performing RSI on weights is *concentrating* pathways: pruning detours from a sixty-second reasoning trace into a compact one-second shortcut that executes faster and occasionally sparks new combinations.
+- **【Imagination / analogy】The “1% perfect minor error” and the water-cup concentration law**
+  - Because a probabilistic base inevitably produces rare, statistically self-consistent mistakes—“perfect minor errors” that the model treats as certain and humans cannot exhaustively filter—recursive distillation becomes fatal.
+  - It is like concentrating a cup of water to make room for new water: this works only if both the initial water and every refill are `100%` pure. If even `1%` non-volatile impurity enters, repeated concentration and refilling monotonically enriches the impurity until the cup holds `100%` impurity and collapses.
+- **【Imagination / analogy】From a static tensor vat to a flowing cognitive river**
+  - Human minds tolerate both innate imperfections and noisy everyday inputs without collapsing because cognition is not a stagnant vat of water relying on concentration and refilling—it is a **flowing river**.
+  - A river continuously takes in inputs and emits outputs, self-scouring impurities that fail against reality while depositing verified long-term regularities as riverbed sediment and supporting surface ecosystems (post-linguistic words and viewpoints). Modeling should design the *law of the flow itself*.
+
+#### Narrative
+
+Why can't a probabilistic language model simply reach open-ended recursive self-improvement by reflecting on its own outputs and distilling long reasoning chains into tighter weights? On paper, compressing a sixty-second tensor path into a one-second shortcut sounds appealing. Yet as long as the substrate is probabilistic, it will occasionally emit subtle, internally coherent falsehoods—what I call “perfect minor errors” that look undeniable to the model and slip past human oversight.
+
+**【Imagination / analogy】** Think of a cup of water with finite capacity. If you concentrate the water to make room and pour fresh water in, any `1%` impurity present at the start or in the added water never evaporates; cycle after cycle, concentration drives the mixture toward `100%` impurity until the system collapses.
+
+Human cognition escapes this fate despite constant exposure to flawed information because a living mind is never a static vat or dead ocean of frozen tensors—it is a **flowing river**. Constant inflow and outflow flush away erroneous links whenever predictions collide with real feedback; durable causal lessons settle onto the riverbed like sediment, while surface language and opinions adapt above like plankton and fish responding to rain or drought. Instead of pouring more parameters into a stagnant vat, I want to design the self-scouring flow law itself.
+
+> **【Scholarly note | Theoretical and empirical observation】Model Collapse under recursive synthetic training**
+>
+> Shumailov et al. (*Nature*, 2024) demonstrated mathematically and experimentally across generative models that recursively training on model-generated data causes *Model Collapse*: finite-sample statistical approximation errors and functional expressivity errors compound across generations, progressively erasing the tails of the distribution (early collapse) before converging on degenerate, repetitive outputs (late collapse). This result formalizes why closed-loop probabilistic re-ingestion amplifies minor errors much like the water-concentration analogy above; whether an open, feedback-scoured graph avoids analogous drift remains a hypothesis requiring direct empirical testing. [Shumailov et al., Nature 2024](https://www.nature.com/articles/s41586-024-07566-y)
+
+![Figure 10. Recursive vat collapse vs. flowing river and meaning-hash loop](../../assets/figures/en/10_vat_vs_river_and_hash_graph.svg)
+
+**【Imagination / analogy and architecture hypothesis】** Figure 10 contrasts recursive impurity enrichment in a static weight vat with feedback scouring in a flowing river (top), and outlines the U-shaped loop decoupling surface physical signals from explicit meaning-hash nodes and hormone-tagged edges (bottom). [Editable source](../../assets/figures/en/10_vat_vs_river_and_hash_graph.drawio)
+
+### 6.3 Decoupling words from meaning hashes, dynamic chunk fission, and three-tier hardware
+
+**【Author's hypothesis】**
+
+#### Key points
+
+- **Revising Section 5.4: completely decoupling surface “words” (post-linguistic) from “meanings” (pre-linguistic)**
+  - Rather than using polysemous surface words or tokens as memory hubs—and wasting high-dimensional context windows disambiguating whether “apple” means the fruit or an iPhone—every distinct unit of meaning receives its own unique **Hash Node** in the shallowest pre-linguistic layer.
+  - Learning a new concept simply allocates a new Hash ID; complex meanings form by combining simpler nodes.
+  - The immediately adjacent layer stores **explicit edges** with multi-hormone scores and **no dense black-box weight matrices**: learning new experience or knowledge draws a new edge between nodes, and an utterance (such as “I drink wine”) activates only a handful of core nodes without combinatorial storage explosion.
+- **Beyond fixed predefined sememes: a four-level dynamic fission / fusion ladder (`P1–P4`)**
+  - “Atomic meanings” are not a human-curated dictionary frozen in advance; they evolve from coarse holistic impressions toward fine causal logic through contrastive fission and recombination:
+  - **P1 Unanalyzed holophrase chunk**: an infant hit while hearing “You must not do that” cannot parse grammar or salience, storing the entire raw stimulus as one coarse Hash Node bound directly to high pain for survival;
+  - **P2 Contrastive fission**: encountering a contrasting episode (e.g., being hugged while hearing “You are so good” with a dopamine reward) lets the system compare episodes and split the coarse node downward into `#you` and `#must-not-do-that`;
+  - **P3 Relational slots and recombination**: agent, action, and negation structure emerge, enabling productive cross-context recombination;
+  - **P4 Sedimented causal meta-logic**: abstract causal regularities settle at the riverbed, remaining splittable upon counterexamples or packable upward into macro-nodes for speed.
+- **Birth-context memory slices (`.dSYM` auditability) and `GPU × CPU × Disk` hardware isomorphism**
+  - Before genuine mastery is verified, assigning a one-line text gloss to a hash would fake understanding; instead, each hash links out-of-band to its **original episode and birth-context memory slice**, preserving lossless raw material for later fission while acting like a compiler's offline `.dSYM` debug symbol table.
+  - This maps cleanly onto three hardware tiers—giving concrete engineering form to Chapter 2's metaphor of “a rational virtual machine running on an emotional host operating system”:
+    1. **`GPU + VRAM` (Pre-linguistic fast intuitive pathfinding)**: holds only compact numeric Hash IDs and short hormone edge vectors—zero text in VRAM—scoring concurrent candidate chains in parallel;
+    2. **`CPU + System RAM` (Post-linguistic slow attribution and graph-surgery workshop)**: caches birth-context memory slices of active hashes in large system RAM, where the branching-friendly CPU compares episodes, attributes causes, splits or merges hash nodes, and syncs updated pure topology back to `VRAM`;
+    3. **`Disk` (Cold lifelong slice store and genealogy archive)**: stores every hash's birth snapshot and fission lineage at zero runtime VRAM cost, loaded into `RAM` for deep refactoring or queried offline to translate any numeric path trace into transparent human-readable history.
+
+#### Narrative
+
+In Section 5.4, I still described memories as connecting through shared “words / tokens.” I now treat their separation as an axiom: **surface words and pre-linguistic meanings must be completely decoupled.** Natural language overloads single words with unrelated senses (apple-the-fruit versus Apple-the-phone), forcing token-based models to burn massive context matrices on disambiguation. Assigning each distinct sense a dedicated Hash ID eliminates node-level polysemy at the root. Better still, we dispense with dense neural weight matrices altogether: the top pre-linguistic layer holds only Hash Nodes (allocating new hashes endlessly as new concepts appear), and the next layer holds explicit edges tagged with positive or negative hormone scores.
+
+Yet asking how the very first nodes arise reveals why we cannot rely on a static, hand-authored list of “absolute semantic atoms.” When an infant is struck and hears “You must not do that!”, they have no idea which word carries primary weight; they bind the entire unanalyzed sound-and-situation chunk (**P1**) to pain. Only after contrasting episodes—such as being held warmly while hearing “You are so good!”—can the system split that coarse chunk (**P2**) into `#you` and `#must-not-do-that`, organize structural roles for free recombination (**P3**), and eventually deposit abstract causal meta-logic (**P4**).
+
+This also resolves interpretability without bloating VRAM: before a concept is truly understood, a single-sentence dictionary definition is dishonest; what belongs behind a hash is the **raw birth-context memory slice** as understood at the time. That insight maps naturally onto modern heterogeneous hardware: **`GPU + VRAM`** keeps only numeric Hash IDs and hormone edge scores for ultra-fast parallel intuitive pathfinding with zero text overhead; **`CPU + System RAM`** caches active context slices to perform logical attribution and node fission/fusion surgery before pushing clean graph updates back to VRAM; and **`Disk`** archives the full genealogy like an offline `.dSYM` symbol file so humans can audit any numeric reasoning chain without paying a single megabyte of runtime VRAM. Remarkably, Chapter 2's personal metaphor—“a rational virtual machine (`CPU + RAM` attribution and refactoring) running on an emotional host system (`GPU + VRAM` hormone-weighted intuition)”—turns into a literal systems architecture.
+
+> **【Scholarly note | Language acquisition, semantic primitives, and latent interpretability】Sememes, holophrase splitting, wake-sleep refactoring, and latent neuralese**
+>
+> Several threads in existing literature clarify what is shared and what differs in this design: (1) In lexical semantics, Zhendong Dong's *HowNet* (open-sourced by Tsinghua NLP as `OpenHowNet`) decomposes word senses using ~2,000 atomic *sememes*, whereas developmental psycholinguist Michael Tomasello's *Usage-Based Theory* shows empirically that infants begin with unanalyzed whole-utterance *holophrases* and derive slots and constructions via contrastive *chunk-splitting*—closely paralleling the `P1→P4` fission trajectory over a static sememe list. (2) In library learning, Ellis et al.'s `DreamCoder` (2021) alternates wake-phase problem solving with sleep-phase abstraction that refactors stored traces into reusable primitives. (3) In token-free reasoning and interpretability, Meta's `Large Concept Models (LCM)` (2024) and continuous latent reasoning `Coconut` (2024) operate above surface tokens in continuous vector spaces, which can drift into opaque internal “neuralese,” while Anthropic's Sparse Autoencoders (`SAE`, 2024) recover monosemantic features post hoc at significant training and runtime VRAM cost. Keeping numeric hash topology in VRAM while archiving raw birth-context slices on Disk/RAM aims for native monosemantic traceability at zero runtime VRAM overhead, pending prototype validation. [OpenHowNet](https://github.com/thunlp/OpenHowNet) · [DreamCoder](https://arxiv.org/abs/2006.08381) · [Meta LCM](https://arxiv.org/abs/2412.08821) · [Coconut](https://arxiv.org/abs/2412.06769) · [Anthropic SAE](https://transformer-circuits.pub/2024/scaling-monosemanticity/)
+
+![Figure 11. Dynamic meaning-fission ladder and three-tier hardware mapping](../../assets/figures/en/11_fission_pyramid_and_hardware_tiers.svg)
+
+**【Author's hypothesis / Conceptual illustration】** Figure 11 pairs the four-level dynamic fission ladder from holistic chunks (`P1`) to causal meta-logic (`P4`) on the left with the `GPU/VRAM`, `CPU/RAM`, and `Disk` cognitive-storage hierarchy on the right. [Editable source](../../assets/figures/en/11_fission_pyramid_and_hardware_tiers.drawio)
+
+### 6.4 The internalized sensor-butler, multi-hormone state table, and concurrent path scoring
+
+**【Author's hypothesis】**
+
+#### Key points
+
+- **The internalized butler as a multi-hormone bodily sensor**
+  - Rather than an external hardcoded rule interceptor, the “butler” is re-conceived as intrinsic sensory-affective machinery that translates tactile pain, reward, or emotional impact in conversation into multi-dimensional hormone values written to live state and memory edges.
+- **State determinism: neither `Temperature` dice-rolling nor a rigid static lookup table**
+  - Standard LLMs use a single static `Temperature` parameter and random seeds to mimic variety, substituting dice rolls for logical thought.
+  - Eliminating random token sampling does not reduce the model to a frozen one-to-one lookup table: the system maintains a continuously flowing **multi-hormone state table** (e.g., dopamine, norepinephrine / pain-alertness, calmness, joy, sadness, anger). Given the exact hormone state at a moment, path selection follows deterministically from functional scoring, yet the hormone table itself shifts with every interaction—just as a person interprets a sad event differently when joyful versus grieving, or calm versus angry.
+- **The “glowing red iron” example and concurrent pathfinding**
+  - Imagine encountering a glowing red block of iron: initially attracted along `#red-glow → #cute-liking` (illustrative dopamine edge `+2`), touching it inflicts a burn, causing the pain sensor to write a high-alert edge `#glowing-iron → #severe-burn → #withdraw` (illustrative norepinephrine / pain score `+90`).
+  - On the next encounter, concurrent spreading pathfinding evaluates all connected chains through a composite function combining edge scores (positive and negative) with the live hormone table; the `+90` avoidance chain decisively outweighs the `+2` curiosity chain and descends layer by layer into speech or motor withdrawal (retaining at most minimal phrase-affinity smoothing at the final surface verbalization step in an initial MVP).
+
+#### Narrative
+
+Translating Sections 4 and 5.3–5.5 (“base weight,” “base color,” and present-state modulation) into an executable engine led me to replace single-parameter `Temperature` sampling with **an internalized sensor-butler, a live multi-hormone table, and concurrent node pathfinding**. Earlier I assumed a butler had to police the model from outside; I realized that in human biology, the foundational butler *is* our sensory-hormonal apparatus—tactile pain, pleasure, and affective jolts writing chemical weights directly into experience.
+
+A common misunderstanding in discussion is that removing probabilistic temperature must yield a rigid lookup table that repeats identical outputs forever. Not at all: human responses vary across moments not because neurons roll random seeds, but because **internal states flow**. Interpreting a sad remark while happy activates different associative channels than interpreting the same remark while sad or agitated. Replacing a dead scalar `Temperature` with a live **multi-hormone state table** makes every step state-deterministic in logic while keeping understanding dynamically alive.
+
+The “glowing red iron” trace shows how fast this learns without dense backpropagation: an initial mild attraction to shiny red (`+2` dopamine) leads to a burn, and the pain sensor immediately records a `+90` norepinephrine/pain link on `#glowing-iron → #burn`. Next time, concurrent pathfinding fans out across all linked chains, evaluates the hormone scoring function, selects the winning chain, and progressively lowers it toward concrete words or action—updating behavior permanently from a single grounded episode.
+
+> **【Scholarly note | Cognitive architectures and graph computation】Spreading activation, neuromodulation, and Graph Neural Networks (GNNs)**
+>
+> Propagating activation across concept links has classic roots in Collins and Loftus as well as Anderson's `ACT-R` cognitive architecture (*Spreading Activation*), while computational neuroscience models neuromodulators as global gating parameters—for example, Doya (2002) formalized how dopamine signals reward prediction error and plasticity whereas norepinephrine regulates arousal and attentional breadth. By contrast, although modern Graph Neural Networks (GNNs, e.g., Kipf & Welling, 2017) compute over nodes and edges, standard GNN layers still rely on learned dense weight matrices for message passing. Within this project's hypothesis, parameterized GNNs might serve as auxiliary surface unpackers, whereas the pre-linguistic core seeks explicit, weight-matrix-free path scoring over hormone-tagged edges. [ACT-R](http://act-r.psy.cmu.edu/) · [Doya, 2002](https://doi.org/10.1016/S0893-6080(02)00044-8) · [Kipf & Welling, 2017](https://arxiv.org/abs/1609.02907)
+
+### 6.5 The U-shaped loop, embodied actions bound to meanings, and a 0/1 pyramid channel
+
+**【Author's hypothesis / Cross-modal extension】**
+
+#### Key points
+
+- **Post-language as all physical-world surface signals in a U-shaped loop**
+  - “Post-language” encompasses every surface signal exchanged with the physical world—written text, spoken audio, facial expressions, sensor streams, and bodily motion.
+  - Both inputs and outputs live in this post-linguistic layer, connected by a U-shaped cycle: **post-linguistic physical input → upward unpacking into pre-linguistic meaning hashes and hormone shifts → concurrent graph pathfinding → downward descent back into speech or physical action**.
+- **Embodied intelligence: binding actions directly to meaning nodes**
+  - Because the core layer operates on language-agnostic meaning hashes rather than words, embodied robotics never needs to detour through text tokens—motor primitives and trajectories can bind directly to pre-linguistic meaning nodes under the same reward and pain feedback loop.
+- **Connecting the “everything-as-signal-unit and `0/1` dynamic pyramid” hypothesis**
+  - Studying attention and `KV Cache` also led me to a bottom-up signal unification hypothesis: audio need not be stripped of prosody via speech-to-text first, but can enter and exit directly as specialized frequency-band symbols alongside sensor and motor symbols; pushed to the digital limit where all signals reduce to `0` and `1`, a **multi-layer `0/1` dynamic pyramid** can condense frequent bit patterns into primary units and higher-level super-units (compressing routine intervals to save cache while zooming down to fine bit-level control on surprises), then expand super-units back to `0/1` outputs.
+  - Such a `0/1` dynamic pyramid provides a natural candidate **ascending/descending signal elevator** on the two arms of the U-loop, while the explicit meaning-hash and hormone graph sits at the apex in place of a next-token probabilistic backbone.
+
+#### Narrative
+
+Once the pre-linguistic hash graph is in place, the rising-and-falling curve from Sections 5.6–5.8 becomes an explicit **U-shaped processing loop**. Everything available in reality—someone saying “you gained weight,” a frown, a camera frame, a motor pulse—belongs to the post-linguistic physical world. Signals must ascend by unpacking into meaning hashes and hormone impacts, traverse the pre-linguistic graph, and descend back into words or bodily action.
+
+Embodied intelligence falls out naturally: rather than tethering robot motion to words, **actions bind directly to meaning nodes**. To bridge raw physical streams and high-level nodes, this loop connects directly with my companion hypothesis on native multimodal signals and binary hierarchies: instead of lossy text transcription, audio frequency-band symbols and sensorimotor pulses can be treated uniformly, and at the lowest level raw `0` and `1` streams can organize into a **hierarchical `0/1` pyramid**—combinations of `0/1` forming primary units, combinations of units forming higher super-units, and top-down expansion driving actuators back in `0/1`. Pairing a bottom-up/top-down `0/1` pyramid as the sensory-motor elevator with the explicit meaning-hash and hormone graph at its peak unifies perception, reasoning, and embodied action within one candidate blueprint.
+
+> **【Scholarly note | Native multimodal and tokenizer-free hierarchies】Frequency-domain tokens and dynamic byte pyramids**
+>
+> Recent work explores both text-free native signal units and tokenizer-free hierarchies: (1) Kyutai's full-duplex speech model `Moshi` (2024) streams neural audio codec tokens directly alongside text to preserve paralinguistic tone, while Physical Intelligence's `FAST` (2025) applies the Discrete Cosine Transform (DCT) to compress high-frequency continuous robot trajectories into frequency-domain action tokens. (2) At the byte level, `bGPT` (2024) models binary data directly, and Meta's `Byte Latent Transformer (BLT)` (2024) together with Hwang et al.'s `H-Net` (2025) replace fixed tokenizers with entropy-driven or end-to-end dynamic chunking hierarchies over raw bytes. Existing systems retain dense probabilistic backbones; coupling a dynamic byte/frequency pyramid as the I/O codec beneath an explicit meaning-hash graph is a cross-paradigm synthesis proposed here for future testing. [Moshi](https://arxiv.org/abs/2410.00037) · [FAST](https://arxiv.org/abs/2501.09747) · [bGPT](https://arxiv.org/abs/2402.19155) · [Meta BLT](https://arxiv.org/abs/2412.09871) · [H-Net](https://arxiv.org/abs/2507.07955)
+
+### 6.6 Zero-meaning infant cold start and subtracting from human cognition into AI
+
+**【Philosophical position / Author's hypothesis】**
+
+#### Key points
+
+- **Challenging the pretraining dogma: a zero-meaning infant cold start**
+  - It is easy to assume a model must ingest trillions of words in pretraining to acquire meta-cognition before doing anything useful—yet human infants are born without any pretrained text corpus.
+  - Under this hypothesis, a system can boot in a **`0`-meaning-node** state: possessing zero pretrained weights and only innate `foundation` hormone sensors plus contrastive fission rules, defining its very first meaning hashes and edges bottom-up from environmental and social feedback.
+- **Why affective interpretive bias is a feature: building genuine thought before benchmark tools**
+  - With a multi-hormone table, anger or sadness will skew how an input is interpreted. Rather than a bug, this mirrors genuine human understanding—different baseline hormone sensitivities naturally express distinct personalities.
+  - Instead of chasing a “smarter benchmark-solving black box,” I want to simulate transparent, human-like listening and thought across the full human hormone range first; for an initial text MVP, an **empathic companion (an AI girlfriend / companion dialogue prototype)** offers the sharpest testbed because genuine emotional alignment versus shallow token-stitching is immediately felt.
+- **“AI is not built by adding onto humans, but by subtracting from humans”**
+  - Once transparent human-like cognition works across the full hormone spectrum, creating a calm, reliable task-oriented AI agent requires no separate black-box stack.
+  - We simply **subtract** on top of human cognition—attenuating or zeroing out specific hormone dimensions such as anger, tilt, or emotional rumination—turning the exact same meaning graph into an ultra-calm task agent.
+
+#### Narrative
+
+When asked how to prevent an end-to-end text system from learning the same opaque shortcuts as conventional LLMs during pretraining, my answer is simple: **why assume massive pretraining is mandatory at all?** Returning to the “infant” starting point in Section 5.9, a newborn begins with **zero meaning nodes**—no pretrained corpus, only innate `foundation` sensors for hunger, pain, and comfort. Through real feedback, attribution, node creation, and chunk fission, conceptual structure can grow bottom-up from zero.
+
+Likewise, when challenged that hormone modulation will cause biased interpretations when “angry” or “upset,” I ask: **why shouldn't it?** My goal in Anyone's Intelligence has never been to engineer a cleverer exam-taking black box, but to uncover transparent, human-like thinking and listening. Variations in hormone thresholds define distinct personalities, and affective shifts are part of how humans actually understand one another—which is why my preferred first language MVP is an **empathic AI companion / AI girlfriend prototype**, where deep attunement to subtext and mood matters most.
+
+That leads directly to a guiding principle: **AI is not constructed by piling mechanisms above human cognition; AI is obtained by subtracting from human cognition.** You do not need an assistant to lose its temper while executing a workflow—but once genuine, non-black-box human thinking is working with a full hormone table, dialing down or deleting specific hormone weights like anger or agitation immediately yields a composed, focused task-oriented agent from the very same cognitive core.
+
+> **【Scholarly note | Zero-pretraining cognition and affective decision theory】Experience-grounded reasoning (NARS) and somatic markers**
+>
+> Two established research traditions provide useful counterpoints: (1) Pei Wang's Non-Axiomatic Reasoning System (`NARS` / `OpenNARS`) formalizes general intelligence under the *Assumption of Insufficient Knowledge and Resources (AIKR)*, explicitly rejecting static web-scale pretraining in favor of booting with an empty concept network that grows strictly from real-time experiential feedback. (2) Neuroscientist Antonio Damasio's *Somatic Marker Hypothesis* argues that bodily and emotional state markers are not irrational noise but indispensable heuristics enabling humans to prune decision trees and navigate social empathy. Extending these ideas into a dual-mode system—first validating full-spectrum affective empathy and then ablating selected hormone dimensions into a calm task agent—constitutes a falsifiable engineering hypothesis unique to this project. [OpenNARS](https://github.com/opennars/OpenNARS-for-Applications) · [NARS overview](https://cis.temple.edu/~pwang/NARS-Intro.html)
+
+![Figure 12. Hormone-modulated pathfinding and subtraction from human to AI](../../assets/figures/en/12_hormone_pathfinding_and_subtraction.svg)
+
+**【Author's hypothesis / Conceptual illustration】** Figure 12 illustrates internalized sensor-written hormone edges and concurrent path scoring with the “glowing red iron” example (top), followed by the three-stage progression from a zero-meaning infant start through full-hormone empathic cognition to hormone-subtracted task AI (bottom). [Editable source](../../assets/figures/en/12_hormone_pathfinding_and_subtraction.drawio)
+
+### 6.7 Candidate minimal prototypes and open engineering challenges
+
+**【Open questions / Prototype roadmap】**
+
+#### Key points
+
+- **Two complementary offline minimal viable prototype (MVP) tracks**
+  - **Track A (Language empathy and hormone-subtraction toggle)**: within a bounded offline dialogue domain, use a lightweight surface unpacker to map utterances into meaning hashes and hormone impacts, testing multi-hormone path scoring, offline `.dSYM` context-slice auditing, and one-switch ablation between full-hormone companion mode and emotion-zeroed task mode.
+  - **Track B (Zero-meaning infant cold-start sandbox)**: initialize `0` meaning nodes with only pain and reward sensors (simulating glowing red iron and contrastive praise/reprimand holophrases) to test autonomous `P1→P4` fission and resilience against injected minor edge errors via feedback scouring.
+- **Primary unresolved engineering bottlenecks**
+  - **Black-box-free upward unpacking**: because all real inputs and texts live in the post-linguistic layer, reliably unpacking complex natural language into meaning hashes and hormone deltas without leaning on a conventional black-box LLM remains the hardest step in the U-loop.
+  - **Mathematical stability of multi-hormone scoring**: specifying decay rates, multiplicative vs. additive coupling, and homeostatic bounds so extreme hormone spikes do not permanently lock path selection.
+- **Current status and safety alignment**
+  - Every mechanism in Chapter 6 remains a conceptual design awaiting implementation; future experiments follow the controlled ablation rules in the [early research plan](../RESEARCH_PLAN.md) and the offline isolation requirements in the [safety documentation](../SAFETY.md).
+
+#### Narrative
+
+With Chapter 6, the abstract cognitive chain from November and the December weightless-graph architecture lock together across representation, hardware, and developmental philosophy: `VRAM` scores numeric hash paths under live hormones, `CPU + RAM` refactors coarse chunks using stored birth-context slices, and `Disk` preserves a lifelong `.dSYM` genealogy for transparent offline auditing. Next steps can stay small and offline—either a micro-sandbox testing zero-meaning infant fission on glowing-iron and holophrase contrasts, or a bounded dialogue prototype testing whether subtracting specific hormone dimensions cleanly shifts an empathic companion graph into a calm task agent.
+
+At the same time, the hardest bottleneck sits squarely in plain sight: all human training material and conversation arrive as post-linguistic surface signals, so bridging complex natural language upward into pure meaning hashes and hormone scores—without smuggling a conventional black-box pretrained model back into the core—remains an open problem alongside formalizing homeostatic multi-hormone math. Recording both the unified architecture and its sharpest unsolved hurdles is how I want Anyone's Intelligence to grow in public.

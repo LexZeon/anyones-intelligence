@@ -62,13 +62,13 @@ def language_switch(lang):
 def build(lang):
     t=CONFIG[lang]
     md=(MDROOT/t['file']).read_text(encoding='utf-8')
-    units=re.split(r'(?m)^(## (?:[一二三四五]|[1-5]) [^\n]*|### 5\.\d+[^\n]*)\n',md)
+    units=re.split(r'(?m)^(## (?:[一二三四五六]|[1-6]) [^\n]*|### [56]\.\d+[^\n]*)\n',md)
     content=[];nav=[];figures=[];counts={'points':0,'prose':0,'notes':0,'suggestions':0}
     for index in range(1,len(units),2):
         heading=units[index].lstrip('#').strip();text=units[index+1]
         ident='section-'+str((index+1)//2)
-        is_sub=heading.startswith('5.');num,title=heading.split(' ',1)
-        order={'一':'01','二':'02','三':'03','四':'04','五':'05','1':'01','2':'02','3':'03','4':'04','5':'05'}.get(num,num)
+        is_sub=bool(re.match(r'^[56]\.',heading));num,title=heading.split(' ',1)
+        order={'一':'01','二':'02','三':'03','四':'04','五':'05','六':'06','1':'01','2':'02','3':'03','4':'04','5':'05','6':'06'}.get(num,num)
         nav.append((ident,order,title,is_sub));shared=[]
         def take_quote(m):
             q=m.group(0)
@@ -101,8 +101,8 @@ def build(lang):
         if len(splits)==1 and not prefix.strip():body+='<p class="chapter-intro">'+t['intro']+'</p>'
         level='h3' if is_sub else 'h2'
         content.append('<section class="content-section '+('subsection' if is_sub else 'chapter')+'" id="'+ident+'"><header class="section-heading"><span class="section-number">'+order+'</span><'+level+'>'+html.escape(title)+'</'+level+'></header>'+body+''.join(shared)+'</section>')
-    assert len(figures)==9,figures
-    assert counts=={'points':16,'prose':16,'notes':4,'suggestions':0},counts
+    assert len(figures)==12,figures
+    assert counts=={'points':24,'prose':24,'notes':10,'suggestions':0},counts
     nav_html=''.join('<a href="#'+ident+'" class="'+('sub' if sub else 'main')+'"><span>'+order+'</span><span>'+html.escape(title)+'</span></a>' for ident,order,title,sub in nav)
     page=f'''<!doctype html><html lang="{t['html_lang']}" class="html-{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Anyone's Intelligence · {t['title']} · {meta['version']}</title><link rel="stylesheet" href="./research.css?v=1.0.0"><meta name="theme-color" content="#080808"><meta name="description" content="{html.escape(t['subtitle'],quote=True)}"><link rel="canonical" href="{BASE_URL}research/{'zh.html' if lang=='zh' else ''}"><link rel="icon" href="../favicon.svg" type="image/svg+xml"></head><body data-mode="all" id="top">
 <header class="topbar"><a class="brand" href="#top">Anyone's Intelligence</a><div class="top-actions"><a class="back-home" href="../{'zh.html' if lang=='zh' else ''}">{'项目首页' if lang=='zh' else 'Project home'}</a><a class="journal-link" href="../{'zh.html' if lang=='zh' else ''}#research-log">{'研究日志' if lang=='zh' else 'Research log'}</a>{language_switch(lang)}<button class="menu-button" type="button">{t['menu']} ☰</button></div></header><div class="progress"></div>
