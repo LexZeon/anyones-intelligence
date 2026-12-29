@@ -19,6 +19,7 @@ Anyone's Intelligence 是我学习人工智能、探索语言模型中模拟认�
 - [早期研究计划](docs/RESEARCH_PLAN.md)
 - [安全要求](docs/SAFETY.md)
 - [可编辑图源](assets/figures/source/README.md)
+- [个人随笔：如果通用智能真的做出来了（非工程目标）](docs/VISION.zh-CN.md)
 
 **研究文档版本：** 1.1.0
 

@@ -3,6 +3,21 @@
   "timezone": "America/Los_Angeles",
   "entries": [
     {
+      "id": "2026-12-29-personal-vision-notes",
+      "date": "2026-12-29",
+      "type": "file",
+      "title": "新增个人社会影响随笔（非工程目标隔离页）",
+      "summary": "新增中英双语个人随笔 docs/VISION.md 与 docs/VISION.zh-CN.md，记录作者关于可量化减负、不可交易个体 Share、自身尚未想透的现实漏洞以及走向真实世界探索的随想，并在文首与 README 明确声明该文档不构成工程北极星，不约束任何代码或实验。",
+      "title_en": "Added personal notes on social impact (isolated from engineering)",
+      "summary_en": "Added bilingual personal notes (docs/VISION.md and docs/VISION.zh-CN.md) recording the author's non-prescriptive thoughts on measurable everyday benefits, a non-tradable individual Share, open unresolved flaws, and spontaneous real-world exploration, explicitly isolated from engineering goals and experiments.",
+      "files": [
+        { "path": "docs/VISION.md", "change": "added" },
+        { "path": "docs/VISION.zh-CN.md", "change": "added" },
+        { "path": "README.md", "change": "modified" },
+        { "path": "README.zh-CN.md", "change": "modified" }
+      ]
+    },
+    {
       "id": "2026-12-29-adopt-lexzeon-license-1-0",
       "date": "2026-12-29",
       "type": "file",

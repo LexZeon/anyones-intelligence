@@ -19,6 +19,7 @@ Quantification is central to this work: I hope to translate changes in state, me
 - [Early research plan](docs/RESEARCH_PLAN.md)
 - [Safety requirements](docs/SAFETY.md)
 - [Editable diagram sources](assets/figures/source/README.md)
+- [Personal notes on social impact (non-engineering)](docs/VISION.md)
 
 **Research documentation version:** 1.1.0
 
