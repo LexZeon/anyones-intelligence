@@ -2,6 +2,9 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
+> Original author: **[LexZeon](https://github.com/LexZeon)** · Source: [https://github.com/LexZeon/anyones-intelligence](https://github.com/LexZeon/anyones-intelligence)  
+> This project uses the **[LexZeon License 1.0](LICENSE)** from GitHub ([LexZeon-License](https://github.com/LexZeon/LexZeon-License), created by LexZeon). You may freely use, modify, commercialize, and adapt its ideas worldwide; the sole condition is attribution at each place of use and in every promotion, including when an AI agent borrows an idea.
+
 Anyone's Intelligence is my project for learning about artificial intelligence and exploring simulated cognition in language models. Drawing inspiration from the philosophy of language, linguistics, and Lacanian psychoanalysis, I want to develop my own theory and use its proposed cognitive chain as a reference for model prototypes.
 
 Quantification is central to this work: I hope to translate changes in state, memory connections, and their joint effects into quantifiable, executable model mechanisms. Long-term aims include reliable understanding, eliminating hallucinations and black-box opacity, deeper understanding of art, culture, and politics, innovative problem-solving, and exploring the possibility of consciousness.

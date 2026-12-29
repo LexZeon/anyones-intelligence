@@ -3,6 +3,23 @@
   "timezone": "America/Los_Angeles",
   "entries": [
     {
+      "id": "2026-12-29-adopt-lexzeon-license-1-0",
+      "date": "2026-12-29",
+      "type": "file",
+      "title": "采用 LexZeon协议 1.0（LexZeon License 1.0）与 AI 借鉴署名规范",
+      "summary": "在仓库根目录新增中英双语 LICENSE（LexZeon协议 1.0），并在 AGENTS.md、中英文 README 与网站首页补充项目原作者与协议署名说明：允许免费使用、修改、商用及借鉴研究思路，要求在每处使用与每次宣传中保留署名（包括通过 AI Agent 借鉴思路的情形）。",
+      "title_en": "Adopted LexZeon License 1.0 and AI-assisted attribution rules",
+      "summary_en": "Added the bilingual LICENSE (LexZeon License 1.0) at the repository root and updated AGENTS.md, the English and Chinese READMEs, and the project homepage with author and license attribution notices permitting worldwide royalty-free use, modification, commercialization, and idea adaptation with attribution at each use and in every promotion, including AI-agent-assisted borrowing.",
+      "files": [
+        { "path": "LICENSE", "change": "added" },
+        { "path": "AGENTS.md", "change": "modified" },
+        { "path": "README.md", "change": "modified" },
+        { "path": "README.zh-CN.md", "change": "modified" },
+        { "path": "site/index.html", "change": "modified" },
+        { "path": "site/zh.html", "change": "modified" }
+      ]
+    },
+    {
       "id": "2026-12-24-weightless-meaning-graph-v110",
       "date": "2026-12-24",
       "type": "page",
